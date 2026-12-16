@@ -1,8 +1,8 @@
-# Experiment 1: Custom EventEmitter and Event Loop
+# Experiment 2: File System CRUD using fs Module
 
 ## Aim
 
-Create custom `greet` and `exit` events, simulate click-style event handling, and demonstrate `setTimeout`, `setImmediate`, and `process.nextTick`.
+Perform create, read, update (append), and delete operations on a text file using Node.js `fs`.
 
 ## Requirements
 
@@ -23,10 +23,10 @@ node app.js
 
 ## Expected concepts / operations
 
-- EventEmitter
-- Custom events
-- Event loop
-- process.nextTick
+- fs.writeFileSync()
+- fs.readFileSync()
+- fs.appendFileSync()
+- fs.unlinkSync()
 
 ## Notes
 
