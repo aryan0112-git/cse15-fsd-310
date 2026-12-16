@@ -1,53 +1,49 @@
-# Experiment 9: REST API using Express and MongoDB
+# Experiment 10: Push Project to GitHub
 
 ## Aim
 
-Build a REST API with POST, GET, PUT and DELETE endpoints backed by MongoDB using Mongoose.
+Prepare a clean README and `.gitignore`, then commit and push the MongoDB + Express project to GitHub.
 
 ## Requirements
 
-- Node.js
-- MongoDB
-- Express
-- Mongoose
-- dotenv
-- Nodemon (development)
+- Git
+- GitHub account
+- Experiment 9 project
 
 ## Setup
 
-1. Open this experiment's folder in VS Code.
-2. Run `npm init -y` if the folder does not already contain `package.json`.
-3. Install the packages listed in the practical instructions, if any.
-4. Create the source file(s) using the code supplied in the practical booklet.
+1. Open the project folder in VS Code.
+2. Ensure `.gitignore` excludes `node_modules` and `.env`.
+3. Create a GitHub repository and copy its HTTPS URL.
+4. Replace `YOUR-USERNAME` and `YOUR-REPOSITORY` in the remote command with your own values.
 
 ## Run
 
 ```bash
-npm run dev
+git push -u origin main
 ```
 
 ## Expected concepts / operations
 
-- POST /students
-- GET /students
-- PUT /students/:id
-- DELETE /students/:id
+- README.md
+- .gitignore
+- git init
+- git add
+- git commit
+- git push
 
-## API testing
+## Git commands
 
-Use Thunder Client in VS Code or Postman. For POST/PUT requests, select JSON as the body type and send a sample body such as:
-
-```json
-{
-  "name": "Aman",
-  "age": 21,
-  "course": "B.Tech CSE"
-}
+```bash
+git init
+git add .
+git commit -m "Complete practical"
+git branch -M main
+git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
+git push -u origin main
 ```
 
-## Environment variables
-
-Create a `.env` file locally with your MongoDB connection string and port. Do not commit `.env` to GitHub. Commit an `.env.example` file with placeholder values instead.
+If the remote already exists, update it with `git remote set-url origin YOUR_REPOSITORY_URL`.
 
 ## Notes
 
